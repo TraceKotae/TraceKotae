@@ -2,6 +2,14 @@ Hi, I'm Daniel. In my spare time I run a small self-hosted homelab for my friend
 files, chat, passwords, media, game servers and the tools for our D&D table, on a handful of
 NixOS boxes, reachable only over a NetBird mesh and declared in git.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/mesh-names-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/mesh-names-light.svg">
+    <img alt="The group acc_nextcloud, who may reach Nextcloud, reaches the group scar_nextcloud through the policy acc_nextcloud_tcp: tcp 443, one way" src="assets/mesh-names-light.svg" width="512">
+  </picture>
+</p>
+
 ### Public repositories
 
 - [manamesh](https://github.com/TraceKotae/manamesh): the estate. NixOS hosts, a container
